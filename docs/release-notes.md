@@ -12,6 +12,8 @@ Une version déjà installée est simplement mise à jour (vos réglages sont co
 
 ### Nouveautés de cette version
 
+- **v1.25.3** : arnaques de 2026. Sept nouveaux faux phishings français au banc d'essai (faux numéro d'opposition, abonnement avec IBAN partiel, France Identité, convocation Assurance Maladie, fausse aide aux victimes, compte ENT, partenaire piraté) : quatre passaient mal. Ajout de la marque France Identité et de formulations récentes (« sous 48 heures », « vous identifier », « renseignez votre RIB », « sans action de votre part »…) : 38 cas sur 38 signalés, sans fausse alerte supplémentaire. Le banc d'essai inclut aussi le corpus PhishPLENS (2022-2026, à titre d'information) et le spam de novembre.
+
 - **v1.25.2** : onglet Réputation : le tableau SPF / DMARC / DKIM pouvait rester sur « Lecture en cours… ». La lecture se terminait bien, mais la fenêtre n'était réaffichée que si un autre résultat arrivait. Elle l'est maintenant dès la fin de la lecture ; si le DNS tarde plus de 20 secondes, « Lecture lente… » l'indique.
 
 - **v1.25.1** : onglet Réputation : le SPF, le DMARC et le DKIM ne sont plus lus que pour le domaine de l'expéditeur, le seul qui compte pour l'authenticité du message (moins de requêtes DNS, tableau plus lisible).

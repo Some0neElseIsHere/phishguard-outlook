@@ -171,6 +171,21 @@ Résultat : **77 cas difficiles sur 77 corrects**, 27 avec « Expéditeur vérif
   alerte**. Ce texte est maintenant accepté, et une analyse qui échoue malgré tout classe le message « suspect » avec la
   raison, au lieu de ne rien afficher.
 
+## Arnaques de 2026 (v1.25.3)
+
+- **7 nouveaux faux phishings français**, d'après les alertes Cybermalveillance.gouv.fr et la presse de 2026 : faux
+  numéro d'opposition bancaire (appel au lieu d'un lien), abonnement « confirmé » avec les 4 derniers chiffres de
+  l'IBAN, France Identité (« votre carte d'identité numérique doit être actualisée »), convocation de l'Assurance
+  Maladie, usurpation de Cybermalveillance.gouv.fr elle-même, désactivation du compte ENT, partenaire piraté qui partage
+  un document SharePoint. **Avant correction : 4 sur 7 manqués ou sous-estimés** (France Identité classé sans danger).
+  Après ajout de formulations récentes (« sous 48 heures », « vous identifier », « renseignez votre RIB »…) et de la
+  marque France Identité : **38 sur 38 signalés, 32 en rouge**, sans fausse alerte supplémentaire.
+- **PhishPLENS** (Zenodo, CC BY 4.0) : 377 phishings et 246 messages légitimes d'une université polonaise, de 2022 à
+  2026, ajoutés à titre d'information. **65,8 % des phishings signalés** : ils sont en polonais, langue que les
+  mots-clés de PhishGuard ne couvrent pas, et leurs auteurs ont retiré les liens malveillants et tous les en-têtes
+  Received. Ce nettoyage fait aussi passer les légitimes pour suspects (46 %, faute de parcours vérifiable) : ce chiffre
+  ne mesure pas les fausses alertes réelles.
+
 ## Ce qui reste manqué
 
 Les 20 % de phishings non détectés hors ligne sont presque tous des messages courts, envoyés d'un domaine inconnu
