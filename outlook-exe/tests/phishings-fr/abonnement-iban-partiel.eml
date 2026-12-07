@@ -1,0 +1,40 @@
+Authentication-Results: spf=pass (sender IP is 198.51.100.52) smtp.mailfrom=bounce.mon-espace-abonne.com; dkim=pass (signature was verified) header.d=mon-espace-abonne.com;dmarc=pass action=none header.from=mon-espace-abonne.com;compauth=pass reason=100
+Received: from mail.bounce.mon-espace-abonne.com (198.51.100.177) by PR3P192MB0001.EURP192.PROD.OUTLOOK.COM
+From: Service Abonnés <abonnement@mon-espace-abonne.com>
+To: claire.martin@exemple-pme.fr
+Subject: =?utf-8?q?Confirmation_de_votre_abonnement_mensuel_-_49=2C90_=E2=82=AC?=
+Date: Tue, 24 Mar 2026 17:35:00 +0100
+Message-ID: <73e474e3960c021170de8b3787db6246@bounce.mon-espace-abonne.com>
+MIME-Version: 1.0
+X-PhishGuard-Attendu: rouge
+X-PhishGuard-Cas: abonnement-iban-partiel
+Content-Type: multipart/mixed; boundary="=_pg_73e474e396"
+
+--=_pg_73e474e396
+Content-Type: multipart/alternative; boundary="alt=_pg_73e474e396"
+
+--alt=_pg_73e474e396
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+
+Qm9uam91ciwKClZvdHJlIGFib25uZW1lbnQgUHJlbWl1bSBhIGJpZW4gw6l0w6kgYWN0aXbDqS4g
+VW4gcHLDqWzDqHZlbWVudCBtZW5zdWVsIGRlIDQ5LDkwCuKCrCBzZXJhIGVmZmVjdHXDqSBzdXIg
+dm90cmUgY29tcHRlIHNlIHRlcm1pbmFudCBwYXIgKioqKjAxNzIuCgpTaSB2b3VzIG4nYXZleiBw
+YXMgc291c2NyaXQgY2V0IGFib25uZW1lbnQsIGFubnVsZXotbGUgZGFucyBsZXMgMjQgaGV1cmVz
+IGVuCnJlbnNlaWduYW50IHZvdHJlIFJJQiBwb3VyIGxlIHJlbWJvdXJzZW1lbnQuCgpBbm51bGVy
+IGV0IMOqdHJlIHJlbWJvdXJzw6kgOiBodHRwczovL21vbi1lc3BhY2UtYWJvbm5lLmNvbS9hbm51
+bGF0aW9uP3I9MDE3Mg==
+--alt=_pg_73e474e396
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHkgc3R5bGU9ImZvbnQtZmFtaWx5OkFyaWFsIj48cD5Cb25qb3VyLDwvcD48cD5W
+b3RyZSBhYm9ubmVtZW50IFByZW1pdW0gYSBiaWVuIMOpdMOpIGFjdGl2w6kuIFVuIHByw6lsw6h2
+ZW1lbnQgbWVuc3VlbCBkZSA0OSw5MCDigqwgc2VyYSBlZmZlY3R1w6kgc3VyIHZvdHJlIGNvbXB0
+ZSBzZSB0ZXJtaW5hbnQgcGFyICoqKiowMTcyLjwvcD48cD5TaSB2b3VzIG4nYXZleiBwYXMgc291
+c2NyaXQgY2V0IGFib25uZW1lbnQsIGFubnVsZXotbGUgZGFucyBsZXMgMjQgaGV1cmVzIGVuIHJl
+bnNlaWduYW50IHZvdHJlIFJJQiBwb3VyIGxlIHJlbWJvdXJzZW1lbnQuPC9wPjxwPjxhIGhyZWY9
+Imh0dHBzOi8vbW9uLWVzcGFjZS1hYm9ubmUuY29tL2FubnVsYXRpb24/cj0wMTcyIj5Bbm51bGVy
+IGV0IMOqdHJlIHJlbWJvdXJzw6k8L2E+PC9wPjwvYm9keT48L2h0bWw+
+--alt=_pg_73e474e396--
+--=_pg_73e474e396--

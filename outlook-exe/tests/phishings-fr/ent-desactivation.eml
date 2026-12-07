@@ -1,0 +1,36 @@
+Authentication-Results: spf=pass (sender IP is 198.51.100.239) smtp.mailfrom=bounce.ent-academie-connexion.fr; dkim=pass (signature was verified) header.d=ent-academie-connexion.fr;dmarc=pass action=none header.from=ent-academie-connexion.fr;compauth=pass reason=100
+Received: from mail.bounce.ent-academie-connexion.fr (198.51.100.186) by PR3P192MB0001.EURP192.PROD.OUTLOOK.COM
+From: Espace Numérique de Travail <support@ent-academie-connexion.fr>
+To: claire.martin@exemple-pme.fr
+Subject: =?utf-8?q?Votre_compte_ENT_sera_d=C3=A9sactiv=C3=A9_sous_24_h?=
+Date: Mon, 10 Aug 2026 15:11:00 +0100
+Message-ID: <d1214ea9810f32b9c27a9baa7a7695f5@bounce.ent-academie-connexion.fr>
+MIME-Version: 1.0
+X-PhishGuard-Attendu: rouge
+X-PhishGuard-Cas: ent-desactivation
+Content-Type: multipart/mixed; boundary="=_pg_d1214ea981"
+
+--=_pg_d1214ea981
+Content-Type: multipart/alternative; boundary="alt=_pg_d1214ea981"
+
+--alt=_pg_d1214ea981
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+
+Qm9uam91ciwKClZvdHJlIGNvbXB0ZSBFTlQgbidhIHBhcyDDqXTDqSB2w6lyaWZpw6kgY2V0dGUg
+YW5uw6llLiBJbCBzZXJhIGTDqXNhY3RpdsOpIHNvdXMgMjQKaGV1cmVzLgoKUmVjb25uZWN0ZXot
+dm91cyBhdmVjIHZvcyBpZGVudGlmaWFudHMgYWNhZMOpbWlxdWVzIHBvdXIgbGUgY29uc2VydmVy
+LgoKVsOpcmlmaWVyIG1vbiBjb21wdGUgOiBodHRwczovL2VudC1hY2FkZW1pZS1jb25uZXhpb24u
+ZnIvbG9naW4=
+--alt=_pg_d1214ea981
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHkgc3R5bGU9ImZvbnQtZmFtaWx5OkFyaWFsIj48cD5Cb25qb3VyLDwvcD48cD5W
+b3RyZSBjb21wdGUgRU5UIG4nYSBwYXMgw6l0w6kgdsOpcmlmacOpIGNldHRlIGFubsOpZS4gSWwg
+c2VyYSBkw6lzYWN0aXbDqSBzb3VzIDI0IGhldXJlcy48L3A+PHA+UmVjb25uZWN0ZXotdm91cyBh
+dmVjIHZvcyBpZGVudGlmaWFudHMgYWNhZMOpbWlxdWVzIHBvdXIgbGUgY29uc2VydmVyLjwvcD48
+cD48YSBocmVmPSJodHRwczovL2VudC1hY2FkZW1pZS1jb25uZXhpb24uZnIvbG9naW4iPlbDqXJp
+ZmllciBtb24gY29tcHRlPC9hPjwvcD48L2JvZHk+PC9odG1sPg==
+--alt=_pg_d1214ea981--
+--=_pg_d1214ea981--

@@ -19,6 +19,8 @@ GROUPS = [  # (clé, libellé, type, fixe ?)
     ("apache", "Légitimes récents (listes Apache 2025)", "ham", True),
     ("ham2003", "Légitimes 2003 (SpamAssassin)", "ham", True),
     ("cas-legit", "Légitimes français difficiles (fictifs)", "ham", True),
+    ("plens-phish", "Phishings 2022-2026 PhishPLENS (polonais, anglais ; en-têtes nettoyés)", "phish", False),
+    ("plens-ham", "Légitimes PhishPLENS (en-têtes nettoyés : fausses alertes surestimées)", "ham", False),
 ]
 DROP_PHISH = 1.0   # points de détection perdus sur un corpus fixe
 RISE_HAM = 0.5     # points de fausses alertes gagnés sur un corpus fixe
@@ -32,6 +34,8 @@ def group_of(corpus):
     if corpus.startswith("ham-apache"): return "apache"
     if corpus in ("ham-easy", "ham-easy2", "ham-hard"): return "ham2003"
     if corpus == "ham-cas-difficiles": return "cas-legit"
+    if corpus == "phish-plens": return "plens-phish"
+    if corpus == "ham-plens": return "plens-ham"
     return None
 
 

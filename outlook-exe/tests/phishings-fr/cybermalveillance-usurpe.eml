@@ -1,0 +1,48 @@
+Authentication-Results: spf=pass (sender IP is 198.51.100.67) smtp.mailfrom=bounce.assistance-victimes-cyber.fr; dkim=pass (signature was verified) header.d=assistance-victimes-cyber.fr;dmarc=pass action=none header.from=assistance-victimes-cyber.fr;compauth=pass reason=100
+Received: from mail.bounce.assistance-victimes-cyber.fr (198.51.100.109) by PR3P192MB0001.EURP192.PROD.OUTLOOK.COM
+From: Cybermalveillance - Service Victimes <expert@assistance-victimes-cyber.fr>
+To: claire.martin@exemple-pme.fr
+Subject: =?utf-8?q?Vous_avez_=C3=A9t=C3=A9_victime_d=27une_escroquerie_en_ligne?=
+Date: Fri, 24 Apr 2026 18:25:00 +0100
+Message-ID: <c5a480e844d14e15bcafdbc5cda2b248@bounce.assistance-victimes-cyber.fr>
+MIME-Version: 1.0
+X-PhishGuard-Attendu: alerte
+X-PhishGuard-Cas: cybermalveillance-usurpe
+Content-Type: multipart/mixed; boundary="=_pg_c5a480e844"
+
+--=_pg_c5a480e844
+Content-Type: multipart/alternative; boundary="alt=_pg_c5a480e844"
+
+--alt=_pg_c5a480e844
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+
+Qm9uam91ciwKCk5vcyBhbmFseXN0ZXMgb250IGlkZW50aWZpw6kgcXVlIHZvdXMgYXZleiDDqXTD
+qSB2aWN0aW1lIGQndW5lIGVzY3JvcXVlcmllLiBVbmUKcHJvY8OpZHVyZSBkZSByZW1ib3Vyc2Vt
+ZW50IGRlIDIgMzgwIOKCrCBhIMOpdMOpIG91dmVydGUgw6Agdm90cmUgbm9tLgoKUG91ciBsYSBk
+w6libG9xdWVyLCBkZXMgZnJhaXMgZGUgZG9zc2llciBkZSA4OSDigqwgc29udCDDoCByw6lnbGVy
+LiBQbHVzCmQnaW5mb3JtYXRpb25zIHN1ciBodHRwczovL3d3dy5jeWJlcm1hbHZlaWxsYW5jZS5n
+b3V2LmZyCgpWb3RyZSBleHBlcnQgYXR0aXRyw6kgdm91cyBhdHRlbmQgYXUgMDkgNzQgMTIgODgg
+MzEu
+--alt=_pg_c5a480e844
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHkgc3R5bGU9ImZvbnQtZmFtaWx5OkFyaWFsIj48cD5Cb25qb3VyLDwvcD48cD5O
+b3MgYW5hbHlzdGVzIG9udCBpZGVudGlmacOpIHF1ZSB2b3VzIGF2ZXogw6l0w6kgdmljdGltZSBk
+J3VuZSBlc2Nyb3F1ZXJpZS4gVW5lIHByb2PDqWR1cmUgZGUgcmVtYm91cnNlbWVudCBkZSAyIDM4
+MCDigqwgYSDDqXTDqSBvdXZlcnRlIMOgIHZvdHJlIG5vbS48L3A+PHA+UG91ciBsYSBkw6libG9x
+dWVyLCBkZXMgZnJhaXMgZGUgZG9zc2llciBkZSA4OSDigqwgc29udCDDoCByw6lnbGVyLiBQbHVz
+IGQnaW5mb3JtYXRpb25zIHN1ciBodHRwczovL3d3dy5jeWJlcm1hbHZlaWxsYW5jZS5nb3V2LmZy
+PC9wPjxwPlZvdHJlIGV4cGVydCBhdHRpdHLDqSB2b3VzIGF0dGVuZCBhdSAwOSA3NCAxMiA4OCAz
+MS48L3A+PC9ib2R5PjwvaHRtbD4=
+--alt=_pg_c5a480e844--
+--=_pg_c5a480e844
+Content-Type: application/pdf; name="Dossier_victime_2380.pdf"
+Content-Disposition: attachment; filename="Dossier_victime_2380.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0tpZHNbXS9Db3VudCAwPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+--=_pg_c5a480e844--

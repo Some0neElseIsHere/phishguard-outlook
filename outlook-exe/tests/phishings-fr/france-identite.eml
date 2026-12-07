@@ -1,0 +1,39 @@
+Authentication-Results: spf=pass (sender IP is 198.51.100.109) smtp.mailfrom=bounce.france-identite-maj.fr; dkim=pass (signature was verified) header.d=france-identite-maj.fr;dmarc=pass action=none header.from=france-identite-maj.fr;compauth=pass reason=100
+Received: from mail.bounce.france-identite-maj.fr (198.51.100.14) by PR3P192MB0001.EURP192.PROD.OUTLOOK.COM
+From: France Identité <notification@france-identite-maj.fr>
+To: claire.martin@exemple-pme.fr
+Subject: =?utf-8?q?Votre_carte_d=27identit=C3=A9_num=C3=A9rique_doit_=C3=AAtre_actual?=
+ =?utf-8?q?is=C3=A9e?=
+Date: Thu, 16 Jul 2026 16:05:00 +0100
+Message-ID: <ec0a04cbcaad2da87491031b7e583999@bounce.france-identite-maj.fr>
+MIME-Version: 1.0
+X-PhishGuard-Attendu: rouge
+X-PhishGuard-Cas: france-identite
+Content-Type: multipart/mixed; boundary="=_pg_ec0a04cbca"
+
+--=_pg_ec0a04cbca
+Content-Type: multipart/alternative; boundary="alt=_pg_ec0a04cbca"
+
+--alt=_pg_ec0a04cbca
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+
+Qm9uam91ciwKClN1aXRlIMOgIGxhIG1pc2Ugw6Agam91ciByw6lnbGVtZW50YWlyZSwgdm90cmUg
+Y2FydGUgZCdpZGVudGl0w6kgbnVtw6lyaXF1ZSBkb2l0CsOqdHJlIGFjdHVhbGlzw6llIGF2YW50
+IGxlIDE1IGR1IG1vaXMuCgpTYW5zIGFjdHVhbGlzYXRpb24sIHZvdHJlIGlkZW50aXTDqSBudW3D
+qXJpcXVlIHNlcmEgc3VzcGVuZHVlIGV0IHZvcyBkw6ltYXJjaGVzCmVuIGxpZ25lIGJsb3F1w6ll
+cy4KCkFjdHVhbGlzZXIgbW9uIGlkZW50aXTDqSBudW3DqXJpcXVlIDogaHR0cHM6Ly9mcmFuY2Ut
+aWRlbnRpdGUtbWFqLmZyL2FjdHVhbGlzZXI=
+--alt=_pg_ec0a04cbca
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHkgc3R5bGU9ImZvbnQtZmFtaWx5OkFyaWFsIj48cD5Cb25qb3VyLDwvcD48cD5T
+dWl0ZSDDoCBsYSBtaXNlIMOgIGpvdXIgcsOpZ2xlbWVudGFpcmUsIHZvdHJlIGNhcnRlIGQnaWRl
+bnRpdMOpIG51bcOpcmlxdWUgZG9pdCDDqnRyZSBhY3R1YWxpc8OpZSBhdmFudCBsZSAxNSBkdSBt
+b2lzLjwvcD48cD5TYW5zIGFjdHVhbGlzYXRpb24sIHZvdHJlIGlkZW50aXTDqSBudW3DqXJpcXVl
+IHNlcmEgc3VzcGVuZHVlIGV0IHZvcyBkw6ltYXJjaGVzIGVuIGxpZ25lIGJsb3F1w6llcy48L3A+
+PHA+PGEgaHJlZj0iaHR0cHM6Ly9mcmFuY2UtaWRlbnRpdGUtbWFqLmZyL2FjdHVhbGlzZXIiPkFj
+dHVhbGlzZXIgbW9uIGlkZW50aXTDqSBudW3DqXJpcXVlPC9hPjwvcD48L2JvZHk+PC9odG1sPg==
+--alt=_pg_ec0a04cbca--
+--=_pg_ec0a04cbca--
