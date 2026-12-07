@@ -1,0 +1,38 @@
+Authentication-Results: spf=pass (sender IP is 198.51.100.248) smtp.mailfrom=bounce.convocation-assurance-sante.fr; dkim=pass (signature was verified) header.d=convocation-assurance-sante.fr;dmarc=pass action=none header.from=convocation-assurance-sante.fr;compauth=pass reason=100
+Received: from mail.bounce.convocation-assurance-sante.fr (198.51.100.67) by PR3P192MB0001.EURP192.PROD.OUTLOOK.COM
+From: Assurance Maladie <rdv@convocation-assurance-sante.fr>
+To: claire.martin@exemple-pme.fr
+Subject: =?utf-8?q?Convocation_=3A_examen_de_sant=C3=A9_obligatoire?=
+Date: Wed, 04 Feb 2026 07:32:00 +0100
+Message-ID: <cd77d5eeda71a90ea17312b347510bdd@bounce.convocation-assurance-sante.fr>
+MIME-Version: 1.0
+X-PhishGuard-Attendu: rouge
+X-PhishGuard-Cas: convocation-cpam
+Content-Type: multipart/mixed; boundary="=_pg_cd77d5eeda"
+
+--=_pg_cd77d5eeda
+Content-Type: multipart/alternative; boundary="alt=_pg_cd77d5eeda"
+
+--alt=_pg_cd77d5eeda
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+
+TWFkYW1lLCBNb25zaWV1ciwKClZvdXMgw6p0ZXMgY29udm9xdcOpKGUpIMOgIHVuIGV4YW1lbiBk
+ZSBzYW50w6kuIENvbmZpcm1leiB2b3RyZSByZW5kZXotdm91cyBldAp2b3MgaW5mb3JtYXRpb25z
+IGQnYXNzdXLDqSBzb3VzIDQ4IGhldXJlcy4KClNhbnMgY29uZmlybWF0aW9uLCBsZSB2ZXJzZW1l
+bnQgZGUgdm9zIHJlbWJvdXJzZW1lbnRzIHBvdXJyYSDDqnRyZSBzdXNwZW5kdS4KCkNvbmZpcm1l
+ciBtb24gcmVuZGV6LXZvdXMgOiBodHRwczovL2NvbnZvY2F0aW9uLWFzc3VyYW5jZS1zYW50ZS5m
+ci9jb25maXJtZXI=
+--alt=_pg_cd77d5eeda
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHkgc3R5bGU9ImZvbnQtZmFtaWx5OkFyaWFsIj48cD5NYWRhbWUsIE1vbnNpZXVy
+LDwvcD48cD5Wb3VzIMOqdGVzIGNvbnZvcXXDqShlKSDDoCB1biBleGFtZW4gZGUgc2FudMOpLiBD
+b25maXJtZXogdm90cmUgcmVuZGV6LXZvdXMgZXQgdm9zIGluZm9ybWF0aW9ucyBkJ2Fzc3Vyw6kg
+c291cyA0OCBoZXVyZXMuPC9wPjxwPlNhbnMgY29uZmlybWF0aW9uLCBsZSB2ZXJzZW1lbnQgZGUg
+dm9zIHJlbWJvdXJzZW1lbnRzIHBvdXJyYSDDqnRyZSBzdXNwZW5kdS48L3A+PHA+PGEgaHJlZj0i
+aHR0cHM6Ly9jb252b2NhdGlvbi1hc3N1cmFuY2Utc2FudGUuZnIvY29uZmlybWVyIj5Db25maXJt
+ZXIgbW9uIHJlbmRlei12b3VzPC9hPjwvcD48L2JvZHk+PC9odG1sPg==
+--alt=_pg_cd77d5eeda--
+--=_pg_cd77d5eeda--

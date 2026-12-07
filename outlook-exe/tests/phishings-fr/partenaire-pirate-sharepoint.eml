@@ -1,0 +1,40 @@
+Authentication-Results: spf=pass (sender IP is 198.51.100.145) smtp.mailfrom=bounce.cabinet-lemoine-conseil.fr; dkim=pass (signature was verified) header.d=cabinet-lemoine-conseil.fr;dmarc=pass action=none header.from=cabinet-lemoine-conseil.fr;compauth=pass reason=100
+Received: from mail.bounce.cabinet-lemoine-conseil.fr (198.51.100.169) by PR3P192MB0001.EURP192.PROD.OUTLOOK.COM
+From: Maître Sophie Lemoine <s.lemoine@cabinet-lemoine-conseil.fr>
+To: claire.martin@exemple-pme.fr
+Subject: =?utf-8?q?Documents_sign=C3=A9s_-_dossier_en_cours?=
+Date: Thu, 05 Feb 2026 10:30:00 +0100
+Message-ID: <4f5b7ce8d2e8b0407c161c54c512e783@bounce.cabinet-lemoine-conseil.fr>
+MIME-Version: 1.0
+X-PhishGuard-Attendu: alerte
+X-PhishGuard-Cas: partenaire-pirate-sharepoint
+Content-Type: multipart/mixed; boundary="=_pg_4f5b7ce8d2"
+
+--=_pg_4f5b7ce8d2
+Content-Type: multipart/alternative; boundary="alt=_pg_4f5b7ce8d2"
+
+--alt=_pg_4f5b7ce8d2
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+
+Qm9uam91ciwKCkplIHZvdXMgdHJhbnNtZXRzIGxlcyBkb2N1bWVudHMgc2lnbsOpcyBjb25jZXJu
+YW50IG5vdHJlIGRvc3NpZXIuIElscyBzb250CmRpc3BvbmlibGVzIHZpYSBsZSBsaWVuIHPDqWN1
+cmlzw6kgY2ktZGVzc291cy4KCk1lcmNpIGRlIHZvdXMgaWRlbnRpZmllciBhdmVjIHZvdHJlIGFk
+cmVzc2UgcHJvZmVzc2lvbm5lbGxlIHBvdXIgeSBhY2PDqWRlci4KQmllbiBjb3JkaWFsZW1lbnQs
+IFNvcGhpZSBMZW1vaW5lCgpDb25zdWx0ZXIgbGVzIGRvY3VtZW50cyA6IGh0dHBzOi8vY2FiaW5l
+dGxlbW9pbmUtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvc19sZW1vaW5lL0ViWDlr
+UT9lPTRUejg=
+--alt=_pg_4f5b7ce8d2
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHkgc3R5bGU9ImZvbnQtZmFtaWx5OkFyaWFsIj48cD5Cb25qb3VyLDwvcD48cD5K
+ZSB2b3VzIHRyYW5zbWV0cyBsZXMgZG9jdW1lbnRzIHNpZ27DqXMgY29uY2VybmFudCBub3RyZSBk
+b3NzaWVyLiBJbHMgc29udCBkaXNwb25pYmxlcyB2aWEgbGUgbGllbiBzw6ljdXJpc8OpIGNpLWRl
+c3NvdXMuPC9wPjxwPk1lcmNpIGRlIHZvdXMgaWRlbnRpZmllciBhdmVjIHZvdHJlIGFkcmVzc2Ug
+cHJvZmVzc2lvbm5lbGxlIHBvdXIgeSBhY2PDqWRlci4gQmllbiBjb3JkaWFsZW1lbnQsIFNvcGhp
+ZSBMZW1vaW5lPC9wPjxwPjxhIGhyZWY9Imh0dHBzOi8vY2FiaW5ldGxlbW9pbmUtbXkuc2hhcmVw
+b2ludC5jb20vOmI6L2cvcGVyc29uYWwvc19sZW1vaW5lL0ViWDlrUT9lPTRUejgiPkNvbnN1bHRl
+ciBsZXMgZG9jdW1lbnRzPC9hPjwvcD48L2JvZHk+PC9odG1sPg==
+--alt=_pg_4f5b7ce8d2--
+--=_pg_4f5b7ce8d2--

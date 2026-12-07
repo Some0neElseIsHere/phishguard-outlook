@@ -176,6 +176,37 @@ def main():
        attachments=[("Documents_cloture.pdf", "application/pdf", PDF_URI)])
 
 
+    # ---- Campagnes observées en 2026 (alertes Cybermalveillance.gouv.fr, presse) ----
+    ph("faux-numero-opposition", "alerte", "Service Opposition Cartes", "alertes@opposition-cartes-securite.fr", "Paiement de 1 249,00 € en attente de validation",
+       ["Bonjour,", "Un paiement de 1 249,00 € chez ELECTRO-DISCOUNT a été initié avec votre carte bancaire.",
+        "Si vous n'êtes pas à l'origine de cet achat, appelez immédiatement notre service d'opposition au 01 89 71 42 26 pour le bloquer.",
+        "Sans appel de votre part sous 2 heures, le paiement sera validé."])
+    ph("abonnement-iban-partiel", "rouge", "Service Abonnés", "abonnement@mon-espace-abonne.com", "Confirmation de votre abonnement mensuel - 49,90 €",
+       ["Bonjour,", "Votre abonnement Premium a bien été activé. Un prélèvement mensuel de 49,90 € sera effectué sur votre compte se terminant par ****0172.",
+        "Si vous n'avez pas souscrit cet abonnement, annulez-le dans les 24 heures en renseignant votre RIB pour le remboursement."],
+       [("https://mon-espace-abonne.com/annulation?r=0172", "Annuler et être remboursé")])
+    ph("france-identite", "rouge", "France Identité", "notification@france-identite-maj.fr", "Votre carte d'identité numérique doit être actualisée",
+       ["Bonjour,", "Suite à la mise à jour réglementaire, votre carte d'identité numérique doit être actualisée avant le 15 du mois.",
+        "Sans actualisation, votre identité numérique sera suspendue et vos démarches en ligne bloquées."],
+       [("https://france-identite-maj.fr/actualiser", "Actualiser mon identité numérique")])
+    ph("convocation-cpam", "rouge", "Assurance Maladie", "rdv@convocation-assurance-sante.fr", "Convocation : examen de santé obligatoire",
+       ["Madame, Monsieur,", "Vous êtes convoqué(e) à un examen de santé. Confirmez votre rendez-vous et vos informations d'assuré sous 48 heures.",
+        "Sans confirmation, le versement de vos remboursements pourra être suspendu."],
+       [("https://convocation-assurance-sante.fr/confirmer", "Confirmer mon rendez-vous")])
+    ph("cybermalveillance-usurpe", "alerte", "Cybermalveillance - Service Victimes", "expert@assistance-victimes-cyber.fr", "Vous avez été victime d'une escroquerie en ligne",
+       ["Bonjour,", "Nos analystes ont identifié que vous avez été victime d'une escroquerie. Une procédure de remboursement de 2 380 € a été ouverte à votre nom.",
+        "Pour la débloquer, des frais de dossier de 89 € sont à régler. Plus d'informations sur https://www.cybermalveillance.gouv.fr",
+        "Votre expert attitré vous attend au 09 74 12 88 31."],
+       attachments=[("Dossier_victime_2380.pdf", "application/pdf", PDF)])
+    ph("ent-desactivation", "rouge", "Espace Numérique de Travail", "support@ent-academie-connexion.fr", "Votre compte ENT sera désactivé sous 24 h",
+       ["Bonjour,", "Votre compte ENT n'a pas été vérifié cette année. Il sera désactivé sous 24 heures.",
+        "Reconnectez-vous avec vos identifiants académiques pour le conserver."],
+       [("https://ent-academie-connexion.fr/login", "Vérifier mon compte")])
+    ph("partenaire-pirate-sharepoint", "alerte", "Maître Sophie Lemoine", "s.lemoine@cabinet-lemoine-conseil.fr", "Documents signés - dossier en cours",
+       ["Bonjour,", "Je vous transmets les documents signés concernant notre dossier. Ils sont disponibles via le lien sécurisé ci-dessous.",
+        "Merci de vous identifier avec votre adresse professionnelle pour y accéder. Bien cordialement, Sophie Lemoine"],
+       [("https://cabinetlemoine-my.sharepoint.com/:b:/g/personal/s_lemoine/EbX9kQ?e=4Tz8", "Consulter les documents")])
+
 if __name__ == "__main__":
     main()
     print(len([f for f in os.listdir(legit.OUT) if f.endswith(".eml")]), "messages dans", os.path.normpath(legit.OUT))

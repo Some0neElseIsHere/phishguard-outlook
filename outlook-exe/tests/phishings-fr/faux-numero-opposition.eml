@@ -1,0 +1,38 @@
+Authentication-Results: spf=pass (sender IP is 198.51.100.187) smtp.mailfrom=bounce.opposition-cartes-securite.fr; dkim=pass (signature was verified) header.d=opposition-cartes-securite.fr;dmarc=pass action=none header.from=opposition-cartes-securite.fr;compauth=pass reason=100
+Received: from mail.bounce.opposition-cartes-securite.fr (198.51.100.50) by PR3P192MB0001.EURP192.PROD.OUTLOOK.COM
+From: Service Opposition Cartes <alertes@opposition-cartes-securite.fr>
+To: claire.martin@exemple-pme.fr
+Subject: =?utf-8?q?Paiement_de_1_249=2C00_=E2=82=AC_en_attente_de_validation?=
+Date: Mon, 27 Apr 2026 16:15:00 +0100
+Message-ID: <031ee7d98d2ca0bbfebbf5beca44385f@bounce.opposition-cartes-securite.fr>
+MIME-Version: 1.0
+X-PhishGuard-Attendu: alerte
+X-PhishGuard-Cas: faux-numero-opposition
+Content-Type: multipart/mixed; boundary="=_pg_031ee7d98d"
+
+--=_pg_031ee7d98d
+Content-Type: multipart/alternative; boundary="alt=_pg_031ee7d98d"
+
+--alt=_pg_031ee7d98d
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+
+Qm9uam91ciwKClVuIHBhaWVtZW50IGRlIDEgMjQ5LDAwIOKCrCBjaGV6IEVMRUNUUk8tRElTQ09V
+TlQgYSDDqXTDqSBpbml0acOpIGF2ZWMgdm90cmUKY2FydGUgYmFuY2FpcmUuCgpTaSB2b3VzIG4n
+w6p0ZXMgcGFzIMOgIGwnb3JpZ2luZSBkZSBjZXQgYWNoYXQsIGFwcGVsZXogaW1tw6lkaWF0ZW1l
+bnQgbm90cmUKc2VydmljZSBkJ29wcG9zaXRpb24gYXUgMDEgODkgNzEgNDIgMjYgcG91ciBsZSBi
+bG9xdWVyLgoKU2FucyBhcHBlbCBkZSB2b3RyZSBwYXJ0IHNvdXMgMiBoZXVyZXMsIGxlIHBhaWVt
+ZW50IHNlcmEgdmFsaWTDqS4=
+--alt=_pg_031ee7d98d
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHkgc3R5bGU9ImZvbnQtZmFtaWx5OkFyaWFsIj48cD5Cb25qb3VyLDwvcD48cD5V
+biBwYWllbWVudCBkZSAxIDI0OSwwMCDigqwgY2hleiBFTEVDVFJPLURJU0NPVU5UIGEgw6l0w6kg
+aW5pdGnDqSBhdmVjIHZvdHJlIGNhcnRlIGJhbmNhaXJlLjwvcD48cD5TaSB2b3VzIG4nw6p0ZXMg
+cGFzIMOgIGwnb3JpZ2luZSBkZSBjZXQgYWNoYXQsIGFwcGVsZXogaW1tw6lkaWF0ZW1lbnQgbm90
+cmUgc2VydmljZSBkJ29wcG9zaXRpb24gYXUgMDEgODkgNzEgNDIgMjYgcG91ciBsZSBibG9xdWVy
+LjwvcD48cD5TYW5zIGFwcGVsIGRlIHZvdHJlIHBhcnQgc291cyAyIGhldXJlcywgbGUgcGFpZW1l
+bnQgc2VyYSB2YWxpZMOpLjwvcD48L2JvZHk+PC9odG1sPg==
+--alt=_pg_031ee7d98d--
+--=_pg_031ee7d98d--
