@@ -13,12 +13,11 @@ jobs:
           curl -sSfL -o p.zip "https://zenodo.org/records/23579138/files/PhishPLENS.zip?download=1"
           unzip -q p.zip -d p
           {
-            echo "== arbre"; find p -maxdepth 3 -type d | head -40
-            echo "== extensions"; find p -type f | sed 's/.*\.//' | sort | uniq -c
-            echo "== fichiers non eml"; find p -type f ! -name '*.eml' | head -20
-            for f in $(find p -type f \( -name '*.csv' -o -name '*.json' -o -name '*.md' \) | head -5); do echo "== $f"; head -c 1500 "$f"; echo; done
-            echo "== exemple d'en-têtes"; f=$(find p -name '*.eml' | head -1); echo "$f"; sed -n '1,/^$/p' "$f" | cut -c1-150 | head -40
-            echo "== liens"; grep -ohiE "https?://[^\" <>]{0,60}" $(find p -name '*.eml' | head -50) | sed 's#\(https\?://[^/]*\).*#\1#' | sort | uniq -c | sort -rn | head -15
+            n=$(find p -name '*.eml' | wc -l); echo "eml: $n"
+            for h in Received Authentication-Results DKIM-Signature Received-SPF Message-ID; do echo "$h: $(grep -lis "^$h:" $(find p -name '*.eml') | wc -l)"; done
+            echo "== nazario 2026"; curl -sSI "https://monkey.org/~jose/phishing/phishing-2026" | head -5
+            curl -sSfL -o n26 "https://monkey.org/~jose/phishing/phishing-2026" && echo "taille: $(wc -c < n26)  messages: $(grep -c '^From ' n26)" && grep -m3 '^Date:' n26 && grep '^Date:' n26 | tail -2
+            echo "== nazario 2025 fin"; curl -sSfL -o n25 "https://monkey.org/~jose/phishing/phishing-2025" && echo "messages: $(grep -c '^From ' n25)" && grep '^Date:' n25 | tail -2
           } > probe-result.txt
       - run: |
           git config user.name probe; git config user.email probe@users.noreply.github.com
